@@ -11,5 +11,5 @@ h3. Bei uns kann keiner XML
 * Wir konvertieren Eure Excel in eine XML und schicken sie Euch zurück 
 (gilt derzeit nur für die Stationsdaten - Programmdaten per Hand schreiben wird zuviel)
 
-oder einarbeiten in XML: [[Kurzworkshop XML]]
+oder einarbeiten in XML: [Kurzworkshop XML](http://bfrtech.critmass.de/redmine/projects/freie-radios-app/wiki/Kurzworkshop_XML)
 
