@@ -10,12 +10,12 @@
 * Die ID ist für die Anzeige ausschlagebend 
 * Der Name wird als Schlagwort in der Suche verwendet. 
 
-<code class="XML">
+'<code class="XML">
 <categories>
   <category name="Reagge	" id="12"/>				
   <category name="Elektronika" id="2"/>
 </categories>
-</code>
+</code>'
 
 ## Transmit-times
 
@@ -37,7 +37,7 @@ recurrence="true" ist eine regelmäßigen Ausstrahlung (Serie).
 * Wiederkehrende Sendungstermine werden in ihrer Prio abgearbeitet, wenn alle Prios gleich sind gewinnt bei Kollisionen nur ein Termin
 * Regeln werden NICHT auf Konsistenz geprüft dies muss schon bei der Sendeplanerstellung geschehen
 
-`<code class="XML">   
+<code class="XML">   
 <transmit-times>  
 Sondersendung
 `<transmit-time date-from="2013-08-21T15:00:00.000+02:00" date-to="2013-08-21T16:59:59.000+02:00" recurrence="false" rerun="false"/>`
