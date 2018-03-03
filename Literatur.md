@@ -12,7 +12,7 @@ https://radiodns.org/developers/documentation/
 ## Apps
 
 FRAPP
-Info: https://www.nerdy-birdy.com/work/frapp/ 
+Info: https://www.nerdy-birdy.com/work/frapp
 API: http://www.fro.at/fetchprogram.php 
 API-Doku: http://www.fro.at/frapp/download/DatenanbindungFRApp.pdf
 
