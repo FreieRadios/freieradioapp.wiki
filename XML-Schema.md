@@ -10,12 +10,13 @@
 * Die ID ist für die Anzeige ausschlagebend 
 * Der Name wird als Schlagwort in der Suche verwendet. 
 
-'<code class="XML">
-<categories>
-  <category name="Reagge	" id="12"/>				
-  <category name="Elektronika" id="2"/>
-</categories>
-</code>'
+`<code class="XML">`  
+`<categories>`
+  `<category name="Reagge	" id="12"/>`  
+  `<category name="Elektronika" id="2"/>`  
+`</categories>`  
+`</code>`  
+
 
 ## Transmit-times
 
