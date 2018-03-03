@@ -58,11 +58,11 @@ recurrence="true" ist eine regelmäßigen Ausstrahlung (Serie).
 					<!--- Jede ungerade Woche Freitags von 17 bis 19 Uhr, mit OddEven (gerade=even, ungerade=odd) -->  
 					<weekly day="DO" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="2" oddEvenWeekNbr="odd"/>  
 
-					<!--Senderhytmus monatsbasiert beginnt mit weekOfMonth ...-->  
-					<!--- Jede 1. und 4. Woche des Monats am Mittwoch -->  
-					<weekOfMonth day="MI" priority="0" time-from="17:00:00" time-to="18:59:59" week1="true" week2="false" week3="false" week4="true" week5="false"/>`  
-					<!--- Jeden letzten und ersten Dienstag im Monat -->  
-					<weekOfMonth day="DI" priority="0" time-from="17:00:00" time-to="18:59:59" lastWeek="true" firstWeek="true"/>  
+			<!--Senderhytmus monatsbasiert beginnt mit weekOfMonth ...-->  
+			<!--- Jede 1. und 4. Woche des Monats am Mittwoch -->  
+			<weekOfMonth day="MI" priority="0" time-from="17:00:00" time-to="18:59:59" week1="true" week2="false" week3="false" week4="true" week5="false"/>`  
+			<!--- Jeden letzten und ersten Dienstag im Monat -->  
+			<weekOfMonth day="DI" priority="0" time-from="17:00:00" time-to="18:59:59" lastWeek="true" firstWeek="true"/>  
 
 	  </transmit-time>    
     </transmit-times>  
