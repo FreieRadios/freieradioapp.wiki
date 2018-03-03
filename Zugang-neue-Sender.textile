@@ -1,0 +1,15 @@
+h3. Wie kommen wir in die App?
+
+* XML schreiben > [[Freie_Radio_App_-_Entwickler#Vorlagen|Vorlage]]
+* Auf Server legen
+* Radio free FM die URL für die Datei schicken
+
+h3. Bei uns kann keiner XML
+
+* Excel nach [[Freie_Radio_App_-_Entwickler#Vorlage|Vorlagen]] ausfüllen 
+* An Radio free FM schicken
+* Wir konvertieren Eure Excel in eine XML und schicken sie Euch zurück 
+(gilt derzeit nur für die Stationsdaten - Programmdaten per Hand schreiben wird zuviel)
+
+oder einarbeiten in XML: [[Kurzworkshop XML]]
+
