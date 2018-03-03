@@ -1,0 +1,29 @@
+In Freien Radio eigentlich ungmöglich: Die Festlegung auf Genre. Man will sich in keine Schublade pressen lassen. Für die Wiederauffindbarkeit der Sendungen mit ähnlichen Interessen muss es aber sein. Auf dem BfR Kongress in Potsda 2014 haben wir deshalb Genre festgelegt. Ev. werden sie in Zukunft angepasst. 
+
+|_.ID|_.Name|_.Erläuterung|
+|>.1|Alternative|Rock, Punk, Grunge, Metal, Blues, Soul, Beat, Country|
+|>.2|Elektronika|House, Techno, Elektro, Drum´n´Bass ...|
+|>.3|HipHop|
+|>.4|Jazz|
+|>.5|Klassik|
+|>.6|Reggae|
+|>.7|R'n'B / Black|
+|>.8|Singer-Songwriter|
+|>.9|U-Musi & Schlager|Volkstümliche Musik, Orchester, James Last, Bert Kämpfert|
+|>.10|Volksmusik|originale Volksmusik, Bänkelsang, Guggenmusi, Jodeln, Blasmusik|
+|>.11|World|Worldmusik|
+|>.12|SoundExperiment|
+|>.13|AndereSpachen|
+|>.14|Gesellschaft| Politik, Arbeit, Soziales, Wirtschaft, Antifa, ...|
+|>.15|International|EineWelt, Frieden, Menschenrechte, ...|
+|>.16|Inklusion|Inklusion, Behinderung, Barrierefreiheit|
+|>.17|Kinder Jugend |
+|>.18|Kultur|Literatur, Fantasy, Film, Theater, ... |
+|>.19|Medien|Computer, Social Media, Rundfunk|
+|>.20|LGBTI-Gender|LGBTI, Gender, Frauen, Männer|
+|>.21|ReligionEthik|
+|>.22|Satire|
+|>.23|Sport|
+|>.24|Talk|Talk, Diskussion, wenn sich was nicht unter den anderen spezifizieren läßt|
+|>.25|Umwelt|
+|>.26|Wissenschaft|Forschung, Medizin, ...|
