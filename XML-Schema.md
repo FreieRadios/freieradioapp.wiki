@@ -38,11 +38,12 @@ recurrence="true" ist eine regelmäßigen Ausstrahlung (Serie).
 * Wiederkehrende Sendungstermine werden in ihrer Prio abgearbeitet, wenn alle Prios gleich sind gewinnt bei Kollisionen nur ein Termin
 * Regeln werden NICHT auf Konsistenz geprüft dies muss schon bei der Sendeplanerstellung geschehen
 
-`<transmit-times>`  
-				`<!--Sondersendung-->`  
-				`<transmit-time date-from="2013-08-21T15:00:00.000+02:00" date-to="2013-08-21T16:59:59.000+02:00" recurrence="false" rerun="false"/>`  
-				`<!--regelmäßige Ausstrahlungen (Serien)-->  
-				`<transmit-time recurrence="true">  
+   <transmit-times>  
+		<!--Sondersendung-->   
+			<transmit-time date-from="2013-08-21T15:00:00.000+02:00" date-to="2013-08-21T16:59:59.000+02:00" recurrence="false" rerun="false"/>  
+
+		<!--regelmäßige Ausstrahlungen (Serien)-->  
+			<transmit-time recurrence="true">  
 				
 		<!-- tägliche Sendezeit beginnt mit daily ...-->  
 			<!--- Jeden Tag von 17 bis 19 Uhr -->  
