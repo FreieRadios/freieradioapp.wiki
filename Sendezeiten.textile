@@ -1,0 +1,25 @@
+Die Sendezeiten über alle Freien Radios abzubilden ist eine der grundlegensten Herausforderungen. Diese Sammlung erhebt keinen Anspruch auf Vollständigkeit und wird erweitert.
+
+|\3.*Serien*|
+|/2.tagesorientiert||einmalig|
+||täglich|
+|/6.wochenorientiert||wöchentlich|
+||werktäglich|
+|/2.14tägig|ungerade / gerade|
+|laufend ab Startdatum Datum mit Wiederholungsfrequenz = 2|
+|/2.4wöchig|laufend ab Startdatum mit Wiederholungsfrequenz = 4|
+| 4wöchig invertiert: einmaliger Aussetzer laufend ab Startdatum mit Wiederholungsfrequenz = 4|
+|/3.monatsorientiert||Monatswoche 1. bis 5.|
+||letzter / erster im Monat|
+||zweitletzter / zweiter im Monat|
+|jahresorientiert|quartalsweise|soundsovielter im Quartal|
+|\3.*Wiederholungen*|
+|tagesorientiert||am Tag danach / davor|
+
+*Episoden*: mehrere Themenfolgen in einer Serie
+
+h3. Bekannte Probleme
+
+* Tages- / Monats- / Jahreswechsel bei Sendungen über 0 Uhr hinaus
+* 4. oder 5. fällt auf einen Monatswechsel
+* gerade / ungerade Tausch, wenn KW 53 auf KW1 wechselt
