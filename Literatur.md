@@ -12,9 +12,9 @@ https://radiodns.org/developers/documentation/
 ## Apps
 
 FRAPP
-* Info: https://www.nerdy-birdy.com/work/frapp
-* API: http://www.fro.at/fetchprogram.php 
-* API-Doku: http://www.fro.at/frapp/download/DatenanbindungFRApp.pdf
+Info: https://www.nerdy-birdy.com/work/frapp
+API: http://www.fro.at/fetchprogram.php
+API-Doku: http://www.fro.at/frapp/download/DatenanbindungFRApp.pdf
 
 Radioplayer http://www.radioplayer.de
 https://cloud.freiesradio-nms.de/index.php/s/9hBrhg6CEWgu2X9
