@@ -41,24 +41,24 @@ recurrence="true" ist eine regelmäßigen Ausstrahlung (Serie).
 `<transmit-times>`  
 				`<!--Sondersendung-->`  
 				`<transmit-time date-from="2013-08-21T15:00:00.000+02:00" date-to="2013-08-21T16:59:59.000+02:00" recurrence="false" rerun="false"/>`  
-				`<!--regelmäßige Ausstrahlungen (Serien)-->`  
-				`<transmit-time recurrence="true">`  
+				`<!--regelmäßige Ausstrahlungen (Serien)-->  
+				`<transmit-time recurrence="true">  
 				
-					`<!-- tägliche Sendezeit beginnt mit daily ...-->`  
-					`<!--- Jeden Tag von 17 bis 19 Uhr -->`  
-					`<daily time-from="17:00:00" time-to="18:59:59"/>`  
+		<!-- tägliche Sendezeit beginnt mit daily ...-->  
+			<!--- Jeden Tag von 17 bis 19 Uhr -->  
+			<daily time-from="17:00:00" time-to="18:59:59"/>    
 					
-					`<!--Senderhytmus wochenbasiert beginnt mit weekly ...-->`  
-					`<!--- Jede Woche Montags von 17 bis 19 Uhr -->`  
-					`<weekly day="MO" priority="0" time-from="17:00:00" time-to="18:59:59"/>`  
-					`<!--- Alle 4 Wochen Freitags von 17 bis 19 Uhr, mit Startdatum -->`  
-					`<weekly day="FR" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="4" date-from="2013-08-21T15:00:00.000+02:00"/>`  
-					`<!--- Sonntags von 17 bis 19 Uhr, mit Startdatum, in den drei Wochen in denen das Gegenereignis nicht stattfindet -->`  
-					`<weekly day="SO" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="4" date-from="2013-08-21T15:00:00.000+02:00" invert="true"/>`  
-					<!--- Jede ungerade Woche Freitags von 17 bis 19 Uhr, mit OddEven (gerade=even, ungerade=odd) -->  
-					<weekly day="DO" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="2" oddEvenWeekNbr="odd"/>  
+		<!--Senderhytmus wochenbasiert beginnt mit weekly ...-->  
+			<!--- Jede Woche Montags von 17 bis 19 Uhr -->  
+			<weekly day="MO" priority="0" time-from="17:00:00" time-to="18:59:59"/>  
+			<!--- Alle 4 Wochen Freitags von 17 bis 19 Uhr, mit Startdatum -->  
+			<weekly day="FR" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="4" date-from="2013-08-21T15:00:00.000+02:00"/>  
+			<!--- Sonntags von 17 bis 19 Uhr, mit Startdatum, in den drei Wochen in denen das Gegenereignis nicht stattfindet -->  
+			<weekly day="SO" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="4" date-from="2013-08-21T15:00:00.000+02:00" invert="true"/>`  
+			<!--- Jede ungerade Woche Freitags von 17 bis 19 Uhr, mit OddEven (gerade=even, ungerade=odd) -->  
+			<weekly day="DO" priority="0" time-from="17:00:00" time-to="18:59:59" weekFrequency="2" oddEvenWeekNbr="odd"/>  
 
-			<!--Senderhytmus monatsbasiert beginnt mit weekOfMonth ...-->  
+		<!--Senderhytmus monatsbasiert beginnt mit weekOfMonth ...-->  
 			<!--- Jede 1. und 4. Woche des Monats am Mittwoch -->  
 			<weekOfMonth day="MI" priority="0" time-from="17:00:00" time-to="18:59:59" week1="true" week2="false" week3="false" week4="true" week5="false"/>`  
 			<!--- Jeden letzten und ersten Dienstag im Monat -->  
