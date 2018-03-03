@@ -1,10 +1,10 @@
-h3. Wie kommen wir in die App?
+## Wie kommen wir in die App?
 
 * XML schreiben > [Vorlage](https://github.com/FreieRadios/freieradioapp/wiki/Dokumentation#Vorlagen)
 * Auf Server legen
 * Radio free FM die URL für die Datei schicken
 
-h3. Bei uns kann keiner XML
+## Bei uns kann keiner XML
 
 * Excel nach [Vorlage](https://github.com/FreieRadios/freieradioapp/wiki/Dokumentation#Vorlagen) ausfüllen 
 * An Radio free FM schicken
