@@ -1,4 +1,4 @@
-![]( freieradioapp/003_applicationPhonegap/www/icon.png) *Hört, macht, unterstützt freie Radios*
+![]( https://github.com/FreieRadios/freieradioapp/003_applicationPhonegap/www/icon.png) *Hört, macht, unterstützt freie Radios*
 
 Die Freie Radio App soll zum Entdecken der Sender anregen.
 
