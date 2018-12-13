@@ -1,4 +1,4 @@
-*Hört macht unterstützt freie Radios*
+*Hört, macht, unterstützt freie Radios*
 
 Die Freie Radio App soll zum Entdecken der Sender anregen.
 
