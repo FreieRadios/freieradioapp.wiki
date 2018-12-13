@@ -1,4 +1,5 @@
 Durch denzentrale Lagerung der Stationsdaten hat jedes Radio die Hoheit über seine Daten selbst.
+Im Moment ist das Format XML. Es gibt die Idee, es zukünftig auf api umzubauen.
 
 Datenkonzept ist zweigeteilt:
   - Grunddaten der Sender werden in der apk mitgeliefert 
