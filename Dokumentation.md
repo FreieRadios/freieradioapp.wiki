@@ -4,6 +4,7 @@ aktuelle XML und Excel http://www.freefm.de/projekte/freieradioapp/stationsdaten
 
 ## Entwicklung
 
+Stream Tracking https://docs.google.com/spreadsheets/d/1o83VNgvdNE8MVhMCEDkDOGw3OimbMUh2zDwbgN0PAaU/edit?usp=sharing
 Freie Radios App-Pad https://pads.radiocorax.de/group.html/31/pad.html/g.AipjDinqCZgi0XHu$Freie%20Radio%20App
 
 
