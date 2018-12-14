@@ -42,8 +42,8 @@ ausgewählte Favoriten werden hier aufgelistet
 hier gibts Infos zur App
 ### Ortung
 
-    Die Ortungsfunktion ermöglicht in Senderliste und im Menü /_Suche_ die Sortierung nach Entfernung zum eigenen Standort.
-    Bei aktivierter Ortungsfunktion wird ein entsprechender Button in Senderliste und Suche eingeblendet.
+Die Ortungsfunktion ermöglicht in Senderliste und im Menü /_Suche_ die Sortierung nach Entfernung zum eigenen Standort.
+Bei aktivierter Ortungsfunktion wird ein entsprechender Button in Senderliste und Suche eingeblendet.
 
 ### Sendeplan¶
 
