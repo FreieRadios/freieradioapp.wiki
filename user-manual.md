@@ -1,4 +1,6 @@
-Idee der App ist die Möglichkeit die Programmpläne aller freien Radios übersichtlich zu präsentieren:
+In der Freie Radios App werden die Streams aller nichtkommerziellen Radios übersichtlich auffindbar. 
+
+Daneben ist es die Idee der Freie Radio App die Programmpläne aller freien Radios übersichtlich zu präsentieren.
 Ihr könnt Euch den Programmplan auf verschiedene Arten anzeigen lassen:
 
 * Programmschema eines Senders
