@@ -6,14 +6,13 @@ Ihr könnt Euch den Programmplan auf verschiedene Arten anzeigen lassen:
 * individuelles Programmschema nach Genre der Sendungen
 
 # Karte
-# Senderliste
-# Sender
+# Liste
 ## Info
 ## Programm
 
 Hier wird das **Programmschema eines Senders** angezeigt.
-# Kontaktdetails
-# Menü
+## Kontaktdetails
+# Burgermenü
 ## Suche
 Die Such-Funktion zeigt ein globales Programmschema aller Sender.
 
