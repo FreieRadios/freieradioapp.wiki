@@ -46,11 +46,11 @@ Die Aktionsfläche "gegenüber" vom Burgermenü oben links hat zwei Belegungen:
 
 
 # Karte
-Die Punktmarker zeigen die Studios der beteiligten freien Radios an. 
+Orts-Markerierungen (POI) zeigen die Lage der Studios aller beteiligten freien Radios an. 
 Mit einem Klick kann ein Playbutton aktiviert werden. So kannst Du direkt in den Live-Stream eines Radios hineinhören.
 
 # Liste
-Aus der Auflistung aller beteiligten freien Radios führt ein Klick zu den Programmschema und Kontakt-Informationen der Radios.
+Aus der Auflistung aller beteiligten freien Radios führt ein Klick auf einen Sender zum Programmschema und Kontakt-Informationen.
 
 # Senderdetails-Info
 Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuell laufenden Programm**.
@@ -91,7 +91,9 @@ Suche mit aktivierter Ortung - Sortierung nach Alphabet - Schaltfläche für Ums
 
 # Karte
 
-hier kommt ihr zurück zur Karte
+Das Orts-Marker-Symbol (POI) im Burgermenü führt Dich zurück zur Karte.
+<img src="https://user-images.githubusercontent.com/34003014/211933941-88edb2fa-bdd5-486f-9a6c-eac476db51e3.jpg" height="350">
+
 
 # Favoriten
 
@@ -101,6 +103,7 @@ ausgewählte Favoriten werden hier aufgelistet
 
 hier gibts Infos zur App
 # Ortung
+<img src=https://user-images.githubusercontent.com/34003014/211934366-fb7678f5-a326-4559-ad2c-a015fc514eb7.jpg" height="500">
 
 Die Ortungsfunktion ermöglicht in Senderliste und im Menü /_Suche_ die Sortierung nach Entfernung zum eigenen Standort.
 Bei aktivierter Ortungsfunktion wird ein entsprechender Button in Senderliste und Suche eingeblendet.
