@@ -85,3 +85,4 @@ Bei aktivierter Ortungsfunktion wird ein entsprechender Button in Senderliste un
 # Sendeplan
 
 Hier kann man sich seinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach den ausgewählten Genre gefiltert.
+![09 3_20230111_Sendeplan_Genre_merge](https://user-images.githubusercontent.com/34003014/211923149-75694386-d282-4364-893d-012b2ce60235.jpg)
