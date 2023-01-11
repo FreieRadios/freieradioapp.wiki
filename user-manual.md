@@ -46,11 +46,28 @@ Die Aktionsfläche "gegenüber" vom Burgermenü oben links hat zwei Belegungen:
 
 
 # Karte
+Die Punktmarker zeigen die Studios der beteiligten freien Radios an. 
+Mit einem Klick kann ein Playbutton aktiviert werden. So kannst Du direkt in den Live-Stream eines Radios hineinhören.
+
 # Liste
+Aus der Auflistung aller beteiligten freien Radios führt ein Klick zu den Programmschema und Kontakt-Informationen der Radios.
+
 # Senderdetails-Info
+Hier gibt es Informationen zur Empfangbarkeit eines Senders und zum aktuell laufenden Programm.
+
+![03 1_20230111_Senderdetails_Info](https://user-images.githubusercontent.com/34003014/211926278-b6dd5977-b558-4d8c-a10e-b5240e9ca6fc.jpg)
+
+
 # Programm
 Hier wird das **Programmschema eines Senders** angezeigt.
+Zuerst siehts Du den heutigen Tag.
+Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die kommende Tage des Kalenders scrollen.
+
+![03 2_20230111_Senderdetails_Programm_heute](https://user-images.githubusercontent.com/34003014/211926843-737bff2f-ea58-4e18-a508-f69d4de2fdf4.jpg)
+
 # Kontakt
+Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter dem Menü Kontakt.
+
 # Burgermenü
 # Suche
 Die Such-Funktion zeigt ein globales Programmschema aller Sender.
