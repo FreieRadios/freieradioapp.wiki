@@ -63,7 +63,7 @@ Hier wird das **Programmschema eines Senders** angezeigt.
 Zuerst siehts Du den heutigen Tag.
 Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die kommende Tage des Kalenders scrollen.
 
-![03 2_20230111_Senderdetails_Programm_heute](https://user-images.githubusercontent.com/34003014/211926843-737bff2f-ea58-4e18-a508-f69d4de2fdf4.jpg)
+<img src="https://user-images.githubusercontent.com/34003014/211928905-c7594789-6376-4504-bf75-3f4cc0fa6cbf.jpg" height="500">
 
 # Kontakt
 Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter dem Menü Kontakt.
@@ -76,6 +76,8 @@ Die Such-Funktion zeigt ein globales Programmschema aller Sender.
 Durchsucht wird
     - bei Sendern Name und Ort.
     - bei Sendung Name, Genre und Beschreibung.
+<img src="https://user-images.githubusercontent.com/34003014/211929876-de87e886-ab75-4a56-8019-4b740c8eba7a.jpg" heigt=500">
+
 Die Suchfunktionen für Sender findet man auch über der Senderliste
 * Die Ergebnisse werden alphabetisch sortiert.
 * Bei aktivierter Ortungsfunktion kann nach Entfernung zum Standort sortiert werden. Eine Schaltfläche für die Sortier-Art wird dafür eingeblendet
@@ -85,9 +87,11 @@ Suche mit aktivierter Ortung - Sortierung nach Entfernung zum Standort in Ulm - 
 
 
 Suche mit aktivierter Ortung - Sortierung nach Alphabet - Schaltfläche für Umschaltung auf Entfernungs-Sortierung
+
 # Karte
 
 hier kommt ihr zurück zur Karte
+
 # Favoriten
 
 
