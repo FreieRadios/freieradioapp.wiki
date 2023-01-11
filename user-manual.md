@@ -53,13 +53,13 @@ Mit einem Klick kann ein Playbutton aktiviert werden. So kannst Du direkt in den
 Aus der Auflistung aller beteiligten freien Radios führt ein Klick zu den Programmschema und Kontakt-Informationen der Radios.
 
 # Senderdetails-Info
-Hier gibt es Informationen zur Empfangbarkeit eines Senders und zum aktuell laufenden Programm.
+Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuell laufenden Programm**.
 
 <img src="https://user-images.githubusercontent.com/34003014/211928492-dfd7080b-0683-4703-a240-1595241f9bd0.jpg" height="500">
 
 
 # Programm
-Hier wird das **Programmschema eines Senders** angezeigt.
+Hier wird das **Programmschema eines Senders** angezeigt. 
 Zuerst siehts Du den heutigen Tag.
 Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die kommende Tage des Kalenders scrollen.
 
@@ -76,7 +76,8 @@ Die Such-Funktion zeigt ein globales Programmschema aller Sender.
 Durchsucht wird
     - bei Sendern Name und Ort.
     - bei Sendung Name, Genre und Beschreibung.
-<img src="https://user-images.githubusercontent.com/34003014/211929876-de87e886-ab75-4a56-8019-4b740c8eba7a.jpg" heigt=500">
+
+<img src="https://user-images.githubusercontent.com/34003014/211929876-de87e886-ab75-4a56-8019-4b740c8eba7a.jpg" heigt="500">
 
 Die Suchfunktionen für Sender findet man auch über der Senderliste
 * Die Ergebnisse werden alphabetisch sortiert.
