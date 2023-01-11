@@ -55,7 +55,7 @@ Aus der Auflistung aller beteiligten freien Radios führt ein Klick zu den Progr
 # Senderdetails-Info
 Hier gibt es Informationen zur Empfangbarkeit eines Senders und zum aktuell laufenden Programm.
 
-<img src="https://user-images.githubusercontent.com/34003014/211926278-b6dd5977-b558-4d8c-a10e-b5240e9ca6fc.jpg" height="300">
+<img src="https://user-images.githubusercontent.com/34003014/211928492-dfd7080b-0683-4703-a240-1595241f9bd0.jpg" height="500">
 
 
 # Programm
@@ -89,6 +89,7 @@ Suche mit aktivierter Ortung - Sortierung nach Alphabet - Schaltfläche für Ums
 
 hier kommt ihr zurück zur Karte
 # Favoriten
+
 
 ausgewählte Favoriten werden hier aufgelistet
 # Info
