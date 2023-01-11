@@ -77,7 +77,7 @@ Durchsucht wird
     - bei Sendern Name und Ort.
     - bei Sendung Name, Genre und Beschreibung.
 
-<img src="https://user-images.githubusercontent.com/34003014/211929876-de87e886-ab75-4a56-8019-4b740c8eba7a.jpg" heigt="500">
+<img src="https://user-images.githubusercontent.com/34003014/211929876-de87e886-ab75-4a56-8019-4b740c8eba7a.jpg" height="500">
 
 Die Suchfunktionen für Sender findet man auch über der Senderliste
 * Die Ergebnisse werden alphabetisch sortiert.
