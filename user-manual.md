@@ -104,12 +104,17 @@ Das Orts-Marker-Symbol (POI) im Burgermenü führt Dich zurück zur Karte.
 ausgewählte Favoriten werden hier aufgelistet
 # Info
 
-hier gibts allgemeine Infos zur App.
+Hier gibts allgemeine Infos zur App.
+
+![07 1_20230111_Info_Menue_klick](https://user-images.githubusercontent.com/34003014/211937554-06343e45-6895-428d-a145-dacea968dc6e.jpg)
+
+
 # Ortung
+Die Ortungsfunktion ermöglicht die Sortierung nach Entfernung zum eigenen Standort.
+Bei aktivierter Ortungsfunktion wird ein Button für die Sortierun in der [Senderliste](#Liste) und im [Menü Suche](#Suche) eingeblendet.
+
 <img src="https://user-images.githubusercontent.com/34003014/211934366-fb7678f5-a326-4559-ad2c-a015fc514eb7.jpg" height="500">
 
-Die Ortungsfunktion ermöglicht in Senderliste und im Menü /_Suche_ die Sortierung nach Entfernung zum eigenen Standort.
-Bei aktivierter Ortungsfunktion wird ein entsprechender Button in Senderliste und Suche eingeblendet.
 
 # Sendeplan
 
