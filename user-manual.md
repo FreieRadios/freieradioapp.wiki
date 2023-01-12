@@ -86,7 +86,7 @@ Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuel
 
 # Programm
 Im Hauptmenü Programm wird das **Programmschema eines Senders** angezeigt. 
-Zuerst siehts Du den heutigen Tag.
+Zuerst siehst Du den heutigen Tag.
 Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die kommende Tage des Kalenders scrollen.
 
 <img src="https://user-images.githubusercontent.com/34003014/211951408-ba59dc9c-6872-4c15-8139-e1ea92b2beef.jpg" height="500">
