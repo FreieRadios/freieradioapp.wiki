@@ -64,11 +64,11 @@ Die Liste der Sender kann mit einem Suchfeld gefiltert und mit Hilfe der [Ortung
 * Die Ergebnisse werden alphabetisch sortiert.
 * Bei aktivierter Ortungsfunktion kann nach Entfernung zum Standort sortiert werden. Eine Schaltfläche für die Sortier-Art wird dafür eingeblendet
 
-_Filtern mit Hilfe des Textfelds über der Liste_ 
+_Filtern mit Hilfe des Textfelds über der Liste_  
 <img src="https://user-images.githubusercontent.com/34003014/211941338-a9bf2e4e-11e2-4f68-bba8-ca3b459c95d7.jpg" height="500">
-<img src="https://user-images.githubusercontent.com/34003014/211941360-87491bc9-e5d0-4e6b-95c2-2dd0566c7f5d.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211949512-cfb8a9c8-d3af-4aba-a50c-dae08689bbb5.jpg" height="500">
 
-_Sortierung nach Entfernung zum Standort in Ulm mit der Schaltfläche für Sortier-Art_ 
+_Sortierung nach Entfernung zum Standort in Ulm mit der Schaltfläche für Sortier-Art_  
 <img src="https://user-images.githubusercontent.com/34003014/211941388-eb061917-6b23-41f3-bb3c-d57f07160a8f.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211941416-a51da40a-48bb-4370-9ab8-418d3984f257.jpg" height="500">
 
