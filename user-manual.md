@@ -149,4 +149,5 @@ Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstel
 <img src="https://user-images.githubusercontent.com/34003014/211945379-e08e0f7f-ab8e-4a04-8f6b-544d91526307.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211945416-44b5e155-6a47-4238-836a-fd5fa7c5dd90.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211945436-e5b85f07-7dcf-40fa-994a-044662904cd0.jpg" height="500">
-<img src="https://user-images.githubusercontent.com/34003014/211945456-3d1b4c20-fcf2-411c-9796-14da3fa631d1.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211951985-e1cc6751-bd15-4f38-afc3-2bae78261d1f.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211951986-3bf375fe-c0a2-4290-94e8-8e94d114b3fb.jpg" height="500">
