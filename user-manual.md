@@ -29,6 +29,8 @@ Je nachdem, wo man sich in der App befindet, zeigt das Hauptmenü zwei unterschi
 - [Programm](#programm)
 - [Kontakt](#kontakt) 
 
+Wird über die Karte oder in der Liste ein einzelner Sender ausgewählt, wird das Menü Sendertetails eingeblendet.
+
 ## Burger-Menü
 Das Burger-Menü oben rechts bietet immer dieselbe Navigationsmöglichkeiten:
 - [Suche](#Suche)
@@ -54,6 +56,8 @@ Mit einem Klick kann ein Playbutton aktiviert werden. So kannst Du direkt in den
 
 Bei aktiviertem Live-Stream wird ein Banner am unteren Rand eingeblendet. Du kannst in der App weitersurfen während Du die Sendung anhörst. Zum Beenden des Streams kannst du das Banner mit einem Klick auf den Schliessen-Button (Kreuz-Symbol) beenden.
 
+Mit langem Klick oder Doppelklick des POI eines Senders können die Senderdetails aufgerufen werden.
+
 <img src="https://user-images.githubusercontent.com/34003014/211941113-206fa872-8b21-403c-98b1-5f96f4631d34.jpg" height="500">
 
 
@@ -65,12 +69,12 @@ Die Liste der Sender kann mit einem Suchfeld gefiltert und mit Hilfe der [Ortung
 * Bei aktivierter Ortungsfunktion kann nach Entfernung zum Standort sortiert werden. Eine Schaltfläche für die Sortier-Art wird dafür eingeblendet
 
 _Filtern mit Hilfe des Textfelds über der Liste_  
-<img src="https://user-images.githubusercontent.com/34003014/211941338-a9bf2e4e-11e2-4f68-bba8-ca3b459c95d7.jpg" height="500">
-<img src="https://user-images.githubusercontent.com/34003014/211949512-cfb8a9c8-d3af-4aba-a50c-dae08689bbb5.jpg" height="500">
-
-_Sortierung nach Entfernung zum Standort in Ulm mit der Schaltfläche für Sortier-Art_  
 <img src="https://user-images.githubusercontent.com/34003014/211941388-eb061917-6b23-41f3-bb3c-d57f07160a8f.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211941416-a51da40a-48bb-4370-9ab8-418d3984f257.jpg" height="500">
+
+_Sortierung nach Entfernung zum Standort in Ulm mit der Schaltfläche für Sortier-Art_  
+<img src="https://user-images.githubusercontent.com/34003014/211941338-a9bf2e4e-11e2-4f68-bba8-ca3b459c95d7.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211949512-cfb8a9c8-d3af-4aba-a50c-dae08689bbb5.jpg" height="500">
 
 Auch in der [Suche](#Suche) kann Filtern und Sortieren mit Ortungsfunktion angewendet werden.
 
@@ -81,14 +85,14 @@ Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuel
 
 
 # Programm
-Hier wird das **Programmschema eines Senders** angezeigt. 
+Im Hauptmenü Programm wird das **Programmschema eines Senders** angezeigt. 
 Zuerst siehts Du den heutigen Tag.
 Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die kommende Tage des Kalenders scrollen.
 
-<img src="https://user-images.githubusercontent.com/34003014/211928905-c7594789-6376-4504-bf75-3f4cc0fa6cbf.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211951408-ba59dc9c-6872-4c15-8139-e1ea92b2beef.jpg" height="500">
 
 # Kontakt
-Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter **Kontakt**.
+Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter **Kontakt** im Hauptmenü Senderdetails.
 
 <img src="https://user-images.githubusercontent.com/34003014/211948478-0d39d8aa-3953-4ddf-922a-9e676d5f1730.jpg" height="500">
 
@@ -114,7 +118,6 @@ Das Orts-Marker-Symbol (POI) im Burger-Menü führt Dich zurück zur Karte.
 
 
 # Favoriten
-
 
 Die Favoriten-Verwaltung findest Du über das Burger-Menü. So kannst Du Deine ausgewählten Sendungen schnell wiederfinden. Ein Klick auf die Stern-Markierung löscht die Sendung aus Deinen Favoriten.
 
