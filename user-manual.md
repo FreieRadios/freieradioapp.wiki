@@ -14,6 +14,9 @@ Zur Navigation gibt es drei Positonen auf dem Bildschirm
 2. Bürger-Menü (oben rechts)
 3. Aktionsfläche (oben links)
 
+<img src="https://user-images.githubusercontent.com/34003014/211944932-afc8b246-6d61-45e4-9be6-5b3ce5e6b93e.jpg" height="500">
+
+
 ## Hauptmenü
 Je nachdem, wo man sich in der App befindet, zeigt das Hauptmenü zwei unterschiedliche Navigations-Menüs:
 
@@ -111,7 +114,7 @@ Das Orts-Marker-Symbol (POI) im Burger-Menü führt Dich zurück zur Karte.
 # Favoriten
 
 
-Im Menü Favoriten kannst Du Deine ausgewählten Sendungen schnell wiederfinden. Die Favoriten werden hier aufgelistet und können von Dir verwaltet werden: Ein Klick auf die Stern-Markierung kannst löscht die Sendung aus Deinen Favoriten.
+Im Menü Favoriten kannst Du Deine ausgewählten Sendungen schnell wiederfinden. Die Favoriten werden hier aufgelistet und können von Dir verwaltet werden: Ein Klick auf die Stern-Markierung löscht die Sendung aus Deinen Favoriten.
 
 <img src="https://user-images.githubusercontent.com/34003014/211939811-b8138514-b78c-44d5-8af4-38573237df55.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211939830-f3abf23c-ad94-4ad8-9fd5-30ba927b71aa.jpg" height="500">
@@ -134,6 +137,10 @@ Bei aktivierter Ortungsfunktion wird ein Button für die Sortierun in der [Sende
 
 # Sendeplan
 
-Mit Hilfe des Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach den ausgewählten Genre gefiltert. So findest Du schnell zu Deine zukünftigen Lieblingssendungen, egal auf welchem Sender sie laufen. 
+Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach den ausgewählten Genre gefiltert. Mit den Pfeiltasten kannst Du durch das Programmschema surfen. So findest Du schnell Deine zukünftigen Lieblingssendungen, egal auf welchem Sender sie laufen. 
 
-![09 3_20230111_Sendeplan_Genre_merge](https://user-images.githubusercontent.com/34003014/211923149-75694386-d282-4364-893d-012b2ce60235.jpg)
+<img src="https://user-images.githubusercontent.com/34003014/211945324-eb20112a-39ac-4929-ba1e-a27a84004110.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211945379-e08e0f7f-ab8e-4a04-8f6b-544d91526307.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211945416-44b5e155-6a47-4238-836a-fd5fa7c5dd90.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211945436-e5b85f07-7dcf-40fa-994a-044662904cd0.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211945456-3d1b4c20-fcf2-411c-9796-14da3fa631d1.jpg" height="500">
