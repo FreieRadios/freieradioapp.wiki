@@ -1,37 +1,38 @@
-In der Freie Radios App werden die Streams aller nichtkommerziellen Radios übersichtlich auffindbar. 
+In der _Freie Radios App_ werden die Streams aller nichtkommerziellen Radios übersichtlich auffindbar. 
 
-Daneben ist es die Idee der Freie Radio App die Programmpläne aller freien Radios übersichtlich zu präsentieren.
+Daneben ist es die Idee der _Freie Radio App_ die Programmpläne aller freien Radios übersichtlich zu präsentieren.
 Ihr könnt Euch den Programmplan auf verschiedene Arten anzeigen lassen:
 
-* Programmschema eines Senders
-* globales Programmschema aller Sender
-* Programmschema gefiltert nach ausgewählten Genre der Sendungen
-* eigene Favoritenliste
+* [Programm](#Programm): Programmschema eines Senders
+* [Liste](#Liste): globales Programmschema aller Sender
+* [Sendeplan](#Sendeplan): Programmschema gefiltert nach ausgewählten Genre der Sendungen
+* [Favoriten](Favoriten): eigene Favoritenliste
 
 # Navigation
 Zur Navigation gibt es drei Positonen auf dem Bildschirm
-1. Hauptmenü (oben Mitte)
+1. Haupt-Menü (oben Mitte)
 2. Bürger-Menü (oben rechts)
 3. Aktionsfläche (oben links)
 
 <img src="https://user-images.githubusercontent.com/34003014/211944932-afc8b246-6d61-45e4-9be6-5b3ce5e6b93e.jpg" height="500">
 
 
-## Hauptmenü
-Je nachdem, wo man sich in der App befindet, zeigt das Hauptmenü zwei unterschiedliche Navigations-Menüs:
+## 1 Haupt-Menü
+Je nachdem, wo man sich in der App befindet, zeigt das Haupt-Menü zwei unterschiedliche Navigations-Menüs:
 
-**Startmenü "Freie Radios"**
+**Start-Menü "Freie Radios"**  
+Das Start-Menü _Freie Radios_ wird beim Start und über der Karte eingeblendet.
 - [Karte](#Karte)
 - [Liste](#Liste)
 
-**Menü Senderdetails**
+**Menü "Senderdetails"**  
+Wenn Du in der Karte oder in der Liste einen einzelnen Sender ausgewählst, wird das Menü _Senderdetails_ eingeblendet.
 - [Info](#Senderdetails-Info)
 - [Programm](#programm)
 - [Kontakt](#kontakt) 
 
-Wird über die Karte oder in der Liste ein einzelner Sender ausgewählt, wird das Menü Sendertetails eingeblendet.
 
-## Burger-Menü
+## 2 Burger-Menü
 Das Burger-Menü oben rechts bietet immer dieselbe Navigationsmöglichkeiten:
 - [Suche](#Suche)
 - [Karte](#Karte)
@@ -40,10 +41,10 @@ Das Burger-Menü oben rechts bietet immer dieselbe Navigationsmöglichkeiten:
 - [Ortung](#Ortung)
 - [Sendeplan](#Sendeplan)
 
-## Aktionsfläche oben links
-Die Aktionsfläche "gegenüber" vom Burgermenü oben links hat zwei Belegungen:
+## 3 Aktionsfläche oben links
+Die Aktionsfläche "gegenüber" vom Burger-Menü oben links hat zwei Belegungen:
 
-**Startmenü "Freie Radios"**
+**Start-Menü "Freie Radios"**
 - Sendemast-Icon: Daten der Sender aktualisieren
 
 **Senderdetails**
@@ -56,27 +57,32 @@ Mit einem Klick kann ein Playbutton aktiviert werden. So kannst Du direkt in den
 
 Bei aktiviertem Live-Stream wird ein Banner am unteren Rand eingeblendet. Du kannst in der App weitersurfen während Du die Sendung anhörst. Zum Beenden des Streams kannst du das Banner mit einem Klick auf den Schliessen-Button (Kreuz-Symbol) beenden.
 
-Mit langem Klick oder Doppelklick des POI eines Senders können die Senderdetails aufgerufen werden.
+Mit langem Klick oder Doppelklick des POI eines Senders können die [Senderdetails](#Senderdetails-Info) aufgerufen werden. Dort findest Du informationen zum aktuellen Programm und zum Sender.
 
 <img src="https://user-images.githubusercontent.com/34003014/211941113-206fa872-8b21-403c-98b1-5f96f4631d34.jpg" height="500">
 
 
 # Liste
-Im Hauptmenü **Liste** findest Du eine übersichtliche Auflistung aller beteiligten freien Radios. Ein Klick auf einen Sender führt weiter ins Menü Senderdetails. Dort findest Du das Programmschema, Informationen zur Empfangbarkeit und Kontakt-Möglichkeiten für den ausgewählten Sender.
+Im Haupt-Menü **Liste** findest Du eine übersichtliche Auflistung aller beteiligten freien Radios. Ein Klick auf einen Sender führt weiter ins Menü [Senderdetails](#Senderdetails-Info). Dort findest Du das aktuelle Programmschema, Informationen zur Empfangbarkeit und Kontakt-Möglichkeiten für den ausgewählten Sender.
 
 Die Liste der Sender kann mit einem Suchfeld gefiltert und mit Hilfe der [Ortungsfunktion](#Ortung) sortiert werden. 
 * Die Ergebnisse werden alphabetisch sortiert.
-* Bei aktivierter Ortungsfunktion kann nach Entfernung zum Standort sortiert werden. Eine Schaltfläche für die Sortier-Art wird dafür eingeblendet
+* Bei aktiver Ortungsfunktion kann nach Entfernung zum Standort sortiert werden. Eine Schaltfläche für die Sortier-Art wird dafür eingeblendet
 
-_Filtern mit Hilfe des Textfelds über der Liste_  
+_Filtern mit Hilfe des Frei-Textfelds über der Liste_  
 <img src="https://user-images.githubusercontent.com/34003014/211941388-eb061917-6b23-41f3-bb3c-d57f07160a8f.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211941416-a51da40a-48bb-4370-9ab8-418d3984f257.jpg" height="500">
 
-_Sortierung nach Entfernung zum Standort in Ulm mit der Schaltfläche für Sortier-Art_  
+_Sortierung nach Entfernung (hier zum Standort in Ulm) mit Hilfe der Schaltfläche für Sortier-Art_  
 <img src="https://user-images.githubusercontent.com/34003014/211941338-a9bf2e4e-11e2-4f68-bba8-ca3b459c95d7.jpg" height="500">
-<img src="https://user-images.githubusercontent.com/34003014/211949512-cfb8a9c8-d3af-4aba-a50c-dae08689bbb5.jpg" height="500">
+<img src="https://user-images.githubusercontent.com/34003014/211949512-cfb8a9c8-d3af-4aba-a50c-dae08689bbb5.jpg" height="500">  
 
-Auch in der [Suche](#Suche) kann Filtern und Sortieren mit Ortungsfunktion angewendet werden.
+Das Symbol auf der Schaltfläche zeigt die Sortier-Art an:  
+- Marker-Symbol: Die alphabetische Sortierung ist aktiv. Die Standort-Sortierung kann gewählt werden.  
+- Alpahbet-Symbol: Die Standort-Sortierung ist aktiv. Die alphabetische Darstellung kann gewählt werden.
+- kein Symbol: Die [Ortungsfunktion](#Ortung) ist ausgeschaltet.
+
+Im Menü [Suche](#Suche) kann Filtern und Sortieren mit Ortungsfunktion auch angewendet werden.
 
 # Senderdetails-Info
 Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuell laufenden Programm**.
@@ -85,30 +91,27 @@ Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuel
 
 
 # Programm
-Im Hauptmenü Programm wird das **Programmschema eines Senders** angezeigt. 
+Im Haupt-Menü Programm wird das **Programmschema eines Senders** angezeigt. 
 Zuerst siehst Du den heutigen Tag.
 Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die kommende Tage des Kalenders scrollen.
 
 <img src="https://user-images.githubusercontent.com/34003014/211951408-ba59dc9c-6872-4c15-8139-e1ea92b2beef.jpg" height="500">
 
 # Kontakt
-Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter **Kontakt** im Hauptmenü Senderdetails.
+Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter **Kontakt** im Haupt-Menü Senderdetails.
 
 <img src="https://user-images.githubusercontent.com/34003014/211948478-0d39d8aa-3953-4ddf-922a-9e676d5f1730.jpg" height="500">
 
 # Suche
-Die Such-Funktion findest Du über das Burger-Menü. Sie zeigt ein globales Programmschema aller Sender.
+Die Such-Funktion findest Du über das Burger-Menü. Sie zeigt ein globales Programmschema aller Sender. Mit einem Freitext-Feld kannst Du nach Sendern und Sendungen suchen.
 
-* Es kann nach Sender und Sendungen gesucht werden.
 Durchsucht wird
-    - bei Sendern Name und Ort.
-    - bei Sendung Name, Genre und Beschreibung.
+- bei Sendern Name und Ort.
+- bei Sendung Name, Genre und Beschreibung.
 
 <img src="https://user-images.githubusercontent.com/34003014/211929876-de87e886-ab75-4a56-8019-4b740c8eba7a.jpg" height="500">
 
-Eine Suchfunktionen für Sender findet man auch über der [Senderliste](#Liste).
-
-Das Such-Ergebnis wird nach nach Alphabet sortiert ausgegeben. Bei Aktivierter [Ortung](#Ortung) wird eine Schaltfläche für Umschaltung zwischen alphabetisher und Entfernungs-Sortierung eingeblendet (siehe Beschreibung unter [Liste](#Liste)
+Das Such-Ergebnis wird nach nach Alphabet sortiert ausgegeben. Bei aktivierter [Ortung](#Ortung) wird eine Schaltfläche für Umschaltung zwischen alphabetisher und Entfernungs-Sortierung eingeblendet. Die Umschaltfunktion ist unter [Liste](#Liste) beschrieben.
 
 # Karte
 
@@ -136,14 +139,17 @@ Hier gibts allgemeine Infos zur App.
 # Ortung
 Die Ortungsfunktion ermöglicht die Sortierung nach Entfernung zum eigenen Standort. Du kannst Sie mit Hilfe des Burger-Menü erreichen.
 
+Bei aktiver Ortungsfunktion wird ein Button für die Sortierung nach Entfernung in der [Senderliste](#Liste) und im [Menü Suche](#Suche) eingeblendet.  
+
 <img src="https://user-images.githubusercontent.com/34003014/211934366-fb7678f5-a326-4559-ad2c-a015fc514eb7.jpg" height="500">
 
-Bei aktivierter Ortungsfunktion wird ein Button für die Sortierung in der [Senderliste](#Liste) und im [Menü Suche](#Suche) eingeblendet.
 
 
 # Sendeplan
 
-Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach Deiner Genre-Auswahl gefiltert. Mit den Pfeiltasten kannst Du durch das gefilterte Programmschema surfen. So findest Du schnell Deine zukünftigen Lieblingssendungen, egal auf welchem Sender sie laufen. In den Beschreibungen der Sendungen findest Du den Stern-Button um die Sendung als Favoriten zu markieren.
+Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach Deiner Genre-Auswahl gefiltert. Mit den Pfeiltasten kannst Du durch das gefilterte Programmschema surfen oder in einen Stunden-Slot hinein navigieren. So findest Du schnell Deine zukünftigen Lieblingssendungen, egal auf welchem Sender sie laufen. 
+
+Ein Stern-Button in den Sendungsbeschreibungen ermöglicht eine Sendung zu markieren. Du nimmst Sie damit in Deine [Favoriten](#Favoriten)-Liste auf.
 
 <img src="https://user-images.githubusercontent.com/34003014/211945324-eb20112a-39ac-4929-ba1e-a27a84004110.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211945379-e08e0f7f-ab8e-4a04-8f6b-544d91526307.jpg" height="500">
@@ -152,4 +158,4 @@ Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstel
 <img src="https://user-images.githubusercontent.com/34003014/211951985-e1cc6751-bd15-4f38-afc3-2bae78261d1f.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211951986-3bf375fe-c0a2-4290-94e8-8e94d114b3fb.jpg" height="500">
 
-Bei Auswahl von mehreren Genre wird das globale Programmschema mit "entweder oder" gefiltert (boolsche Oder-Verknüpfung der ausgewählten Genre).
+Wenn Du mehrere Genre gleichzeitig auswählst, wird das globale Programmschema mit "entweder oder" gefiltert. Es werden alle Sendungen angezeigt, die einem der markierten Genre entsprechen (Oder-Verknüpfung aller markierten Genre).
