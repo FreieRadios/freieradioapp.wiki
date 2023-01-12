@@ -52,26 +52,27 @@ Die Aktionsfläche "gegenüber" vom Burgermenü oben links hat zwei Belegungen:
 Orts-Markierungen (POI) zeigen die Lage der Studios aller beteiligten freien Radios an. 
 Mit einem Klick kann ein Playbutton aktiviert werden. So kannst Du direkt in den Live-Stream eines Radios hineinhören.
 
-Bei aktiviertem Stream wird ein Banner am unteren Rand eingeblendet. Du kannst in der App weitersurfen während Du Deine Sendung anhörst. Zum Beenden des Streams kannst du das Banner mit einem Klick auf den Schliessen-Button (Kreuz-Symbol) beenden.
+Bei aktiviertem Live-Stream wird ein Banner am unteren Rand eingeblendet. Du kannst in der App weitersurfen während Du die Sendung anhörst. Zum Beenden des Streams kannst du das Banner mit einem Klick auf den Schliessen-Button (Kreuz-Symbol) beenden.
 
 <img src="https://user-images.githubusercontent.com/34003014/211941113-206fa872-8b21-403c-98b1-5f96f4631d34.jpg" height="500">
 
 
 # Liste
-Aus der Auflistung aller beteiligten freien Radios führt ein Klick auf einen Sender zum Programmschema und Kontakt-Informationen.
+Im Hauptmenü **Liste** findest Du eine übersichtliche Auflistung aller beteiligten freien Radios. Ein Klick auf einen Sender führt weiter ins Menü Senderdetails. Dort findest Du das Programmschema, Informationen zur Empfangbarkeit und Kontakt-Möglichkeiten für den ausgewählten Sender.
 
-Die Liste kann mit einem Suchfeld gefiltert und mit Hilfe der [Ortungsfunktion](#Ortung) sortiert werden. 
+Die Liste der Sender kann mit einem Suchfeld gefiltert und mit Hilfe der [Ortungsfunktion](#Ortung) sortiert werden. 
 * Die Ergebnisse werden alphabetisch sortiert.
 * Bei aktivierter Ortungsfunktion kann nach Entfernung zum Standort sortiert werden. Eine Schaltfläche für die Sortier-Art wird dafür eingeblendet
 
+_Filtern mit Hilfe des Textfelds über der Liste_
 <img src="https://user-images.githubusercontent.com/34003014/211941338-a9bf2e4e-11e2-4f68-bba8-ca3b459c95d7.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211941360-87491bc9-e5d0-4e6b-95c2-2dd0566c7f5d.jpg" height="500">
+
+_Sortierung nach Entfernung zum Standort in Ulm mit der Schaltfläche für Sortier-Art_
 <img src="https://user-images.githubusercontent.com/34003014/211941388-eb061917-6b23-41f3-bb3c-d57f07160a8f.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211941416-a51da40a-48bb-4370-9ab8-418d3984f257.jpg" height="500">
 
-
-Menü Suche: Sortierung nach Alphabet
-Suche mit aktivierter Ortung - Sortierung nach Entfernung zum Standort in Ulm - Schaltfläche für Umschaltung auf Alphabet-Sortierung
+Auch in der [Suche](#Suche) kann Filtern und Sortieren mit Ortungsfunktion angewendet werden.
 
 # Senderdetails-Info
 Hier gibt es Informationen zur **Empfangbarkeit** eines Senders und zum **aktuell laufenden Programm**.
@@ -89,9 +90,10 @@ Mit Hilfe von Aktionsflächen (Pfeilen) kannst Du durch die vergangenen oder die
 # Kontakt
 Möchtest Du selbst eine Sendung gestalten oder hast Du Fragen zum Programm. Dann kontaktiere Deinen Sender vor Ort. Die Adressen findest Du unter **Kontakt**.
 
-# Burger-Menü
+<img src="https://user-images.githubusercontent.com/34003014/211948478-0d39d8aa-3953-4ddf-922a-9e676d5f1730.jpg" height="500">
+
 # Suche
-Die Such-Funktion zeigt ein globales Programmschema aller Sender.
+Die Such-Funktion findest Du über das Burger-Menü. Sie zeigt ein globales Programmschema aller Sender.
 
 * Es kann nach Sender und Sendungen gesucht werden.
 Durchsucht wird
@@ -102,7 +104,7 @@ Durchsucht wird
 
 Eine Suchfunktionen für Sender findet man auch über der [Senderliste](#Liste).
 
-Das Such-Ergebnis wird nach nach Alphabet sortiert ausgegeben. Ist die [Ortung](#Ortung) aktiviert, gibt es eine Schaltfläche für Umschaltung auf Entfernungs-Sortierung (siehe Beschreibung unter [Liste](#Liste)
+Das Such-Ergebnis wird nach nach Alphabet sortiert ausgegeben. Bei Aktivierter [Ortung](#Ortung) wird eine Schaltfläche für Umschaltung zwischen alphabetisher und Entfernungs-Sortierung eingeblendet (siehe Beschreibung unter [Liste](#Liste)
 
 # Karte
 
@@ -114,7 +116,7 @@ Das Orts-Marker-Symbol (POI) im Burger-Menü führt Dich zurück zur Karte.
 # Favoriten
 
 
-Im Menü Favoriten kannst Du Deine ausgewählten Sendungen schnell wiederfinden. Die Favoriten werden hier aufgelistet und können von Dir verwaltet werden: Ein Klick auf die Stern-Markierung löscht die Sendung aus Deinen Favoriten.
+Die Favoriten-Verwaltung findest Du über das Burger-Menü. So kannst Du Deine ausgewählten Sendungen schnell wiederfinden. Ein Klick auf die Stern-Markierung löscht die Sendung aus Deinen Favoriten.
 
 <img src="https://user-images.githubusercontent.com/34003014/211939811-b8138514-b78c-44d5-8af4-38573237df55.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211939830-f3abf23c-ad94-4ad8-9fd5-30ba927b71aa.jpg" height="500">
@@ -129,15 +131,16 @@ Hier gibts allgemeine Infos zur App.
 
 
 # Ortung
-Die Ortungsfunktion ermöglicht die Sortierung nach Entfernung zum eigenen Standort.
-Bei aktivierter Ortungsfunktion wird ein Button für die Sortierun in der [Senderliste](#Liste) und im [Menü Suche](#Suche) eingeblendet.
+Die Ortungsfunktion ermöglicht die Sortierung nach Entfernung zum eigenen Standort. Du kannst Sie mit Hilfe des Burger-Menü erreichen.
 
 <img src="https://user-images.githubusercontent.com/34003014/211934366-fb7678f5-a326-4559-ad2c-a015fc514eb7.jpg" height="500">
+
+Bei aktivierter Ortungsfunktion wird ein Button für die Sortierung in der [Senderliste](#Liste) und im [Menü Suche](#Suche) eingeblendet.
 
 
 # Sendeplan
 
-Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach den ausgewählten Genre gefiltert. Mit den Pfeiltasten kannst Du durch das Programmschema surfen. So findest Du schnell Deine zukünftigen Lieblingssendungen, egal auf welchem Sender sie laufen. 
+Im Menü Sendeplan kannst Du Dir Deinen **individuellen Sendeplan** zusammenstellen: Das globale Sendungs-Angebot aller beteiligten freien Radios wird nach Deiner Genre-Auswahl gefiltert. Mit den Pfeiltasten kannst Du durch das gefilterte Programmschema surfen. So findest Du schnell Deine zukünftigen Lieblingssendungen, egal auf welchem Sender sie laufen. In den Beschreibungen der Sendungen findest Du den Stern-Button um die Sendung als Favoriten zu markieren.
 
 <img src="https://user-images.githubusercontent.com/34003014/211945324-eb20112a-39ac-4929-ba1e-a27a84004110.jpg" height="500">
 <img src="https://user-images.githubusercontent.com/34003014/211945379-e08e0f7f-ab8e-4a04-8f6b-544d91526307.jpg" height="500">
