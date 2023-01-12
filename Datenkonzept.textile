@@ -6,7 +6,7 @@ Datenkonzept ist zweigeteilt:
   - Grunddaten der Sender werden in der apk mitgeliefert 
   - Stationsdaten werden bei Installation nachgezogen
 
-<img src="https://user-images.githubusercontent.com/34003014/212059717-74d35428-0c84-4069-a060-c6769cbf464a.jpg" height="400">
+<img src="https://user-images.githubusercontent.com/34003014/212059717-74d35428-0c84-4069-a060-c6769cbf464a.jpg" height="500">
 
 
 *_Grunddaten = meta.xml_*
