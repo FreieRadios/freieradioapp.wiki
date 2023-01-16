@@ -1,5 +1,5 @@
 ## Vorlagen
-aktuelle XML und Excel http://www.freefm.de/projekte/freieradioapp/stationsdaten
+aktuelle XML und Excel http://www.freefm.de/artikel/stationsdaten
  
 
 ## Entwicklung
